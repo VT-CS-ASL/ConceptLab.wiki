@@ -6,3 +6,6 @@
     - the pos loss will get from `1 - cosine similarity`
     - the neg loss will get from `cosine similarity`
 4. To ensure that negative images appear less frequently in the prompts we provide, such as `pet`, and that positive images are more prevalent in the given prompts.
+
+## Trainable parameters
+It's `clip_model.token_embedding` which is for text features.
